@@ -1,9 +1,9 @@
 <?php
 // Database configuration
-define('DB_HOST', 'localhost');
+define('DB_HOST', 'kurateddatabase.cli406q2iqs9.eu-north-1.rds.amazonaws.com');
 define('DB_NAME', 'kurated');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_USER', 'admin');
+define('DB_PASS', 'airtel123');
 
 // App configuration
 define('SITE_URL', 'http://localhost/Kurated');
